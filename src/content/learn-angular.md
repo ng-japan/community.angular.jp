@@ -48,3 +48,5 @@
 
 - [Angular inDepth](https://indepth.dev/angular)（英語）
   - 応用的な深い内容の記事が多いコミュニティブログ
+- [OnPush by default: how much real Angular code is ready?](https://frontendatlas.com/research/angular-onpush-readiness)（英語）
+  - オープンソースの Angular アプリ 225 件を静的解析し、OnPush で動かなくなるコードパターンを件数付きでまとめた調査レポート。手元のワークスペースを判定する CLI（`npx onpush-census`）も公開されています。
